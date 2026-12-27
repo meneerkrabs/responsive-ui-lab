@@ -1,0 +1,11 @@
+{
+  "name": "@meneerkrabs/responsive-ui-lab",
+  "version": "0.1.0",
+  "private": true,
+  "devDependencies": {
+    "playwright": "1.66.1"
+  },
+  "scripts": {
+    "test": "node --test gate.test.mjs && node run.mjs"
+  }
+}
