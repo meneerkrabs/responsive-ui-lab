@@ -6,6 +6,6 @@
     "playwright": "1.66.1"
   },
   "scripts": {
-    "test": "node --test gate.test.mjs && node run.mjs"
+    "test": "node --test *.test.mjs && node run.mjs"
   }
 }
